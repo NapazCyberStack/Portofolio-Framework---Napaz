@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Tailwind - [Napaz japaatul khola]</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Konfigurasi tambahan jika ingin kustom warna
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-primary">.</div>
+            
+            <ul class="hidden md:flex space-x-8 font-medium">
+                <li><a href="#home" class="hover:text-primary transition">Home</a></li>
+                <li><a href="#about" class="hover:text-primary transition">About</a></li>
+                <li><a href="#skills" class="hover:text-primary transition">Skills</a></li>
+                <li><a href="#projects" class="hover:text-primary transition">Projects</a></li>
+                <li><a href="#contact" class="hover:text-primary transition">Contact</a></li>
+            </ul>
+
+            <button id="menu-btn" class="md:hidden text-slate-800 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t px-4 py-4 space-y-4 shadow-lg">
+            <a href="#home" class="block hover:text-primary">Home</a>
+            <a href="#about" class="block hover:text-primary">About</a>
+            <a href="#skills" class="block hover:text-primary">Skills</a>
+            <a href="#projects" class="block hover:text-primary">Projects</a>
+            <a href="#contact" class="block hover:text-primary">Contact</a>
+        </div>
+    </nav>
+
+    <section id="home" class="max-w-6xl mx-auto px-4 py-20 flex flex-col-reverse md:flex-row items-center justify-between gap-12">
+        <div class="md:w-1/2 text-center md:text-left">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">
+                Hi, Saya Napaz japaatul khola
+            </h1>
+            <p class="text-lg text-slate-600 mb-8 max-w-lg">
+                Memahami bahasa komputer itu adalah tugas saya akan tetapi saya sendiri juga bingung untuk memahami diri saya sendiri
+            </p>
+        
+        
+  
+  <div class="text-center">
+    
+    <p class="text-xl md:text-2xl text-gray-800 font-medium mt-10 mb-6 italic">
+      "Engineering We Be Trust"
+    </p>
+
+    <button class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 px-10 rounded-full shadow-lg transition duration-300 ease-in-out transform hover:scale-105">
+      Lihat Karya Saya
+    </button>
+    
+  </div>
+</div>
+
+        </div>
+        <div class="md:w-1/2 flex justify-center">
+            <img src="img/Napaz kasep 4k.jpeg" alt="Profile" class="w-64 h-64 md:w-80 md:h-80 rounded-3xl object-cover shadow-2xl rotate-3 hover:rotate-0 transition duration-500">
+        </div>
+    </section>
+
+    <section id="about" class="bg-white py-20">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">About Me</h2>
+            <div class="bg-slate-50 p-8 rounded-2xl shadow-inner border border-slate-100">
+                <div class="space-y-6 text-slate-600 leading-relaxed">
+                    <p><strong class="text-slate-800">Biodata:</strong> Nama saya NAPAZ JAPAATUL KHOLA, seorang mahasiswa yang berdomisili di KARAWANG. Saya sangat menikmati perjalanan belajar saya di dunia teknologi dan desain antarmuka.</p>
+                    <p><strong class="text-slate-800">Pendidikan:</strong> Saat ini saya sedang menempuh pendidikan S1 di STTI SONY SUGEMA jurusan TEKNIK INFORMATIKA, dengan fokus pada UI/UX Design interface.</p>
+                    <p><strong class="text-slate-800">Minat IT:</strong> Saya memiliki minat besar di bidang Design dan Teknologi. Saya bercita-cita untuk Menjadi Engineering Profesional</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<div class="bg-gray-50 min-h-screen py-12 px-4">
+  <h2 class="text-center text-3xl font-bold text-slate-800 mb-10">My Skills</h2>
+
+  <div class="max-w-5xl mx-auto">
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center">
+      
+      <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 w-full max-w-sm text-center">
+        <p class="text-gray-600 font-semibold uppercase tracking-wider">UI/UX</p>
+      </div>
+
+      <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 w-full max-w-sm text-center">
+        <p class="text-gray-600 font-semibold uppercase tracking-wider">Cinematography</p>
+      </div>
+
+      <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 w-full max-w-sm text-center">
+        <p class="text-gray-600 font-semibold uppercase tracking-wider">Microsoft Office</p>
+      </div>
+
+    </div>
+  </div>
+
+   <section class="bg-slate-50 py-20 px-4">
+  <div class="text-center mb-16">
+    <h2 class="text-3xl md:text-4xl font-bold text-slate-800 tracking-tight">Selected Projects</h2>
+  </div>
+
+  <div class="container mx-auto max-w-7xl">
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 justify-items-center">
+      
+      <div class="bg-white rounded-3xl shadow-xl shadow-slate-200/60 overflow-hidden border border-slate-100 flex flex-col w-full max-w-sm transition-transform duration-300 hover:-translate-y-2">
+        <div class="h-64 bg-slate-200 overflow-hidden">
+          <img src="img/microsoft.jpg" alt="Project 1" class="w-full h-full object-cover">
+        </div>
+        <div class="p-8 flex flex-col flex-grow">
+          <h3 class="text-xl font-bold text-slate-800 mb-3">Microsoft Office</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-6">
+           "Membantu Anda memetakan strategi melalui visualisasi data dan dokumentasi yang profesional. Mastering the art of productivity."
+          </p>
+          <a href="#" class="mt-auto text-blue-600 font-bold flex items-center gap-2 hover:gap-3 transition-all">
+            View Live Demo <span class="text-lg">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-xl shadow-slate-200/60 overflow-hidden border border-slate-100 flex flex-col w-full max-w-sm transition-transform duration-300 hover:-translate-y-2">
+        <div class="h-64 bg-slate-200 overflow-hidden">
+          <img src="img/figma.png" alt="Project 2" class="w-full h-full object-cover">
+        </div>
+        <div class="p-8 flex flex-col flex-grow">
+          <h3 class="text-xl font-bold text-slate-800 mb-3">UI/UX Design Interface</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-6">
+            Perancangan antarmuka pengguna yang fokus pada kemudahan akses dan estetika modern.
+          </p>
+          <a href="#" class="mt-auto text-blue-600 font-bold flex items-center gap-2 hover:gap-3 transition-all">
+            View Live Demo <span class="text-lg">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-xl shadow-slate-200/60 overflow-hidden border border-slate-100 flex flex-col w-full max-w-sm transition-transform duration-300 hover:-translate-y-2">
+        <div class="h-64 bg-slate-200 overflow-hidden">
+          <img src="img/cinema.jpg" alt="Project 3" class="w-full h-full object-cover">
+        </div>
+        <div class="p-8 flex flex-col flex-grow">
+          <h3 class="text-xl font-bold text-slate-800 mb-3">Cinematography Portfolio</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-6">
+            Kumpulan karya videografi yang mengabadikan momen berharga dengan teknik pencahayaan profesional.
+          </p>
+          <a href="#" class="mt-auto text-blue-600 font-bold flex items-center gap-2 hover:gap-3 transition-all">
+            View Live Demo <span class="text-lg">→</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 max-w-2xl mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold mb-4">Ayo, Berbicara!</h2>
+        <p class="text-slate-600 mb-12">Punya ide yang bagus? Mari kita diskusikan.</p>
+        <form class="space-y-4 text-left">
+            <div>
+                <label class="block mb-1 font-medium text-sm">Nama Lengkap</label>
+                <input type="text" placeholder="Napazskuyy_" class="w-full p-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-primary focus:outline-none transition">
+            </div>
+            <div>
+                <label class="block mb-1 font-medium text-sm">Email</label>
+                <input type="email" placeholder="napazvictor@gmail.com" class="w-full p-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-primary focus:outline-none transition">
+            </div>
+            <div>
+                <label class="block mb-1 font-medium text-sm">Pesan</label>
+                <textarea rows="4" placeholder="Halo, saya ingin..." class="w-full p-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-primary focus:outline-none transition"></textarea>
+            </div>
+            <button type="submit" class="w-full bg-slate-800 text-white p-3 rounded-lg font-bold hover:bg-slate-700 shadow-lg transition">Kirim Pesan</button>
+        </form>
+    </section>
+
+    <footer class="bg-white border-t py-10 text-center text-slate-500 text-sm">
+        <p>&copy; 2026 Made with Tailwind CSS Pazzzzzzz</p>
+    </footer>
+    
+</body>
+</html>
